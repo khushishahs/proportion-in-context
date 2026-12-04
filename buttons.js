@@ -1,4 +1,6 @@
-// switch button-positioning classes for each trial type
+// This file contains the buttons being used in the experiment, as well as functions for when to show the buttons and how to position them on the screen. 
+
+// switch button-positioning classes for each trial type and condition
 function setButtonLayoutClass(className) {
 var content = document.querySelector("#jspsych-content");
     content.classList.remove("trial-button-position", "subset-button-position", "yes-no-button-position");
@@ -7,7 +9,7 @@ var content = document.querySelector("#jspsych-content");
     }
 }
 
-// play audio and manage button visibiliy for instruction trials
+// play audio and manage button visibility for instruction trials
 function loadNextButton() {
     var wrapper = document.querySelector(".audio-prompt-wrapper");
     var audioPath = wrapper ? wrapper.getAttribute("data-audio-path") : "";

@@ -1,3 +1,5 @@
+// This file contains the code for the party transitions, which are used as a cover story to keep children engaged throughout the experiment. The transition videos are played in a fixed order (after every 4 trials), and the arrow to proceed to the next trial is revealed after the video finishes playing or if there is an error playing the video. 
+
 // choose the next party transition video in the fixed order
 function getCurrentPartyTransitionVideo() {
     return party_transition_videos[partyTransitionIndex];

@@ -1,3 +1,5 @@
+// This file contains global functions that manage the audio prompts and instructions for the experiment, including locking participant responses while audio is playing and managing the sequence of audio prompts and videos.
+
 var audioLockCount = 0;
 
 // manage clickability controls on current screen while audio is playing

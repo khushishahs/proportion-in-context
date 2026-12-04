@@ -1,3 +1,5 @@
+// This file contains functions to set up the experiment layout and scale the experiment to fit the viewport for users running the experiment locally, as the experiment was originally designed to be displayed at a fixed size for Google Chrome or Mozilla Firefox (browsers that support Children Helping Science). 
+
 // position the test buttons to align with the animals on the screen
 function alignTestButtons(content) {
     var buttons = content.querySelectorAll(".jspsych-html-button-response-button");
