@@ -3,7 +3,7 @@ This project includes all stimuli and experiment code files for the registered r
 
 # Experiment Set-Up
 The experiment will be administered using <a href="https://childrenhelpingscience.com">Children Helping Science</a> and was coded using jsPsych. The zip file for the project repository contains 
-1. jsPsych experiment file (proportion-in-context.html) along with accompanying .css (pic.css) and .js components (files are named as “pic_” followed by the labels: “preload_assets”, “global_states”, “buttons”, “cover_story”, “test_stimuli”, “browser_settings”) that are needed to run the study 
+1. jsPsych experiment file (proportion-in-context.html) along with accompanying .css (pic.css) and .js components (“preload_assets”, “global_states”, “buttons”, “cover_story”, “pic_test_stimuli”, “browser_settings”) that are needed to run the study 
 2. Stimuli images (“StimFiles_test” subfolder)
 3. List of stimuli that is read into the program to control the files (pic_test_stimuli.js)
 4. Verbal prompts with experiment scripts and instructions that differ by task condition, i.e., context (“audios” subfolder)
